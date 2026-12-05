@@ -1,12 +1,21 @@
-# Bora Mert Kalkan
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Bora Mert Kalkan. Game programmer. Unity, Unreal, solo dev at Plursus." />
+</p>
 
-**Game programmer.** I design, build and ship small PC games in Unity and Unreal, mostly solo, under my studio [Plursus](https://plursus.itch.io).
+<p align="center">
+  <a href="https://qerk0.github.io/BoraMertKalkanCV.github.io/"><img src="assets/btn-portfolio.svg" width="152" alt="Portfolio" /></a>
+  <a href="https://plursus.itch.io"><img src="assets/btn-itch.svg" width="152" alt="itch.io" /></a>
+  <a href="https://www.youtube.com/@Plursus0"><img src="assets/btn-youtube.svg" width="152" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/bora-mert-kalkan/"><img src="assets/btn-linkedin.svg" width="152" alt="LinkedIn" /></a>
+  <a href="mailto:kalkanboramert@gmail.com"><img src="assets/btn-email.svg" width="152" alt="Email" /></a>
+</p>
 
-Software Engineering student at Eastern Mediterranean University (full scholarship) · Famagusta, Cyprus · open to game programming internships.
+<p align="center">
+  I design, build and ship small PC games in Unity and Unreal, mostly solo, under my studio <a href="https://plursus.itch.io">Plursus</a>.<br />
+  Third-year Software Engineering student at Eastern Mediterranean University on a full scholarship. Open to game programming internships.
+</p>
 
-[Portfolio](https://qerk0.github.io/BoraMertKalkanCV.github.io/) · [itch.io](https://plursus.itch.io) · [YouTube](https://www.youtube.com/@Plursus0) · [LinkedIn](https://www.linkedin.com/in/bora-mert-kalkan/) · [kalkanboramert@gmail.com](mailto:kalkanboramert@gmail.com)
-
-## Games
+<img src="assets/h-games.svg" width="100%" alt="Select game" />
 
 <table>
   <tr>
@@ -38,12 +47,8 @@ Software Engineering student at Eastern Mediterranean University (full scholarsh
 
 **Earlier: CaveMans (2021–2022).** My first studio, three released PC games: *Ratio Errorem Gladius* (action, Unreal), *AstroTest* (puzzle, Unreal) and *There Is No Light* (puzzle, Unity, made for Atom Game Jam).
 
-## Toolbox
+<img src="assets/h-player.svg" width="100%" alt="Player card" />
 
-Unity (C#) · Unreal Engine (C++) · Blender · Aseprite · FL Studio
+<img src="assets/player.svg" width="100%" alt="Class: game programmer. Level: year 3 of 4, Software Engineering at EMU. Studio: Plursus. Base: Famagusta, Cyprus. Quest: game programming internship. Equipment: Unity C#, Unreal C++, Blender, Aseprite, FL Studio. Trophies: 6 games released, Deep Jam accelerator, 46-player live playtest, full scholarship." />
 
-Outside of games: Python, Java, Linux.
-
-## Community
-
-Outreach team at GDND, EMU's game design and development club. I bring game and software industry people to campus as speakers.
+Outside of games I work in Python, Java and Linux, and I'm on the outreach team of GDND, EMU's game design and development club, bringing industry people to campus as speakers.
