@@ -15,6 +15,14 @@
   Third-year Software Engineering student at Eastern Mediterranean University on a full scholarship. Open to game programming internships.
 </p>
 
+<img src="assets/h-story.svg" width="100%" alt="Story" />
+
+I've been making games since 2021. I started with CaveMans, where I released three PC games in Unreal and Unity, and now I build under Plursus and turn the whole process into videos.
+
+What I enjoy most is the programming side: game logic, systems and the tools around them. I've done most of my projects solo, so I also model in Blender, draw in Aseprite and make audio in FL Studio when the game needs it.
+
+Right now I'm taking **KUT** through the GameDev.ist Deep Jam accelerator and building **Plursus Arena** as a viewer-voted series.
+
 <img src="assets/h-games.svg" width="100%" alt="Select game" />
 
 <table>
@@ -51,4 +59,33 @@
 
 <img src="assets/player.svg" width="100%" alt="Class: game programmer. Level: year 3 of 4, Software Engineering at EMU. Studio: Plursus. Base: Famagusta, Cyprus. Quest: game programming internship. Equipment: Unity C#, Unreal C++, Blender, Aseprite, FL Studio. Trophies: 6 games released, Deep Jam accelerator, 46-player live playtest, full scholarship." />
 
-Outside of games I work in Python, Java and Linux, and I'm on the outreach team of GDND, EMU's game design and development club, bringing industry people to campus as speakers.
+<img src="assets/h-inventory.svg" width="100%" alt="Inventory" />
+
+<img src="assets/inventory.svg" width="100%" alt="Engines: Unity, Unreal Engine. Languages: C#, C++, Python, Java, HTML/CSS/JS. Art and audio: Blender, Aseprite, FL Studio. Tools: Git, Linux." />
+
+<img src="assets/h-quests.svg" width="100%" alt="Quest log" />
+
+<img src="assets/questlog.svg" width="100%" alt="2026 to now: founder and game developer at Plursus. 2026 to now: outreach team at GDND, EMU's game dev club. 2024 to 2026: board member for corporate relations at EMU IE Club. 2021 to 2022: game developer at CaveMans, three PC games released on itch.io." />
+
+<img src="assets/h-trophies.svg" width="100%" alt="Trophy room" />
+
+<img src="assets/trophies.svg" width="100%" alt="Full scholarship at EMU. Accepted into the GameDev.ist Deep Jam accelerator with KUT. 6 games released. Civil Game Jam 2026. Atom Game Jam. IBM ile Kodluyorum AI program. CyberStart 2.0 cybersecurity program. Istanbul Education Summit participant." />
+
+<img src="assets/h-stats.svg" width="100%" alt="Stats" />
+
+<p align="center">
+  <img src="profile/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=qerK0&hide_border=true&border_radius=0&background=0A1633&ring=6BE4A0&fire=FFD36B&currStreakNum=FFFFFF&sideNums=CFF3FF&currStreakLabel=6BE4A0&sideLabels=CFF3FF&dates=7FA8C9&stroke=1C3B66" width="49%" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="profile/top-langs.svg" width="49%" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="profile/snake.svg" width="100%" alt="Contribution map" />
+</p>
+
+<p align="center">
+  <a href="mailto:kalkanboramert@gmail.com"><img src="assets/footer.svg" width="100%" alt="Thanks for playing. Continue? kalkanboramert@gmail.com" /></a>
+</p>
