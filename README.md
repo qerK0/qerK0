@@ -51,7 +51,7 @@ Right now I'm taking **KUT** through the GameDev.ist Deep Jam accelerator and bu
   </tr>
 </table>
 
-<a href="https://plursus.itch.io/kut"><img src="assets/kut-ascii.svg" width="100%" alt="KUT.EXE terminal: Erlik's horned face, the KUT logo, a hand of three sevens and a joker, and the ledger at 087 of 101. Every card left in your hand is a debt." /></a>
+<a href="https://plursus.itch.io/kut"><img src="assets/kut-ascii.svg" width="100%" alt="KUT.EXE terminal: the KUT logo spinning as 3D ASCII, a hand of three sevens and a joker, and the ledger at 087 of 101. Every card left in your hand is a debt." /></a>
 
 **In development: Plursus Arena.** A turn-based pixel-art gladiator game run as a viewer-voted series. AI plays the fights, LLM-driven bosses adapt, and the audience votes on gear and life-or-death calls. Deaths are permanent.
 
