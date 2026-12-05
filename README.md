@@ -51,6 +51,8 @@ Right now I'm taking **KUT** through the GameDev.ist Deep Jam accelerator and bu
   </tr>
 </table>
 
+<a href="https://plursus.itch.io/kut"><img src="assets/kut-ascii.svg" width="100%" alt="KUT.EXE terminal: Erlik's horned face, the KUT logo, a hand of three sevens and a joker, and the ledger at 087 of 101. Every card left in your hand is a debt." /></a>
+
 **In development: Plursus Arena.** A turn-based pixel-art gladiator game run as a viewer-voted series. AI plays the fights, LLM-driven bosses adapt, and the audience votes on gear and life-or-death calls. Deaths are permanent.
 
 **Earlier: CaveMans (2021–2022).** My first studio, three released PC games: *Ratio Errorem Gladius* (action, Unreal), *AstroTest* (puzzle, Unreal) and *There Is No Light* (puzzle, Unity, made for Atom Game Jam).
@@ -74,11 +76,11 @@ Right now I'm taking **KUT** through the GameDev.ist Deep Jam accelerator and bu
 <img src="assets/h-stats.svg" width="100%" alt="Stats" />
 
 <p align="center">
-  <img src="profile/stats.svg" width="49%" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=qerK0&hide_border=true&border_radius=0&background=0A1633&ring=6BE4A0&fire=FFD36B&currStreakNum=FFFFFF&sideNums=CFF3FF&currStreakLabel=6BE4A0&sideLabels=CFF3FF&dates=7FA8C9&stroke=1C3B66" width="49%" alt="Contribution streak" />
+  <img src="https://komarev.com/ghpvc/?username=qerK0&label=PROFILE+VIEWS&color=6BE4A0&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=qerK0&hide_border=true&border_radius=0&background=0A1633&ring=6BE4A0&fire=FFD36B&currStreakNum=FFFFFF&sideNums=CFF3FF&currStreakLabel=6BE4A0&sideLabels=CFF3FF&dates=7FA8C9&stroke=1C3B66" width="49%" alt="Contribution streak" />
   <img src="profile/top-langs.svg" width="49%" alt="Most used languages" />
 </p>
 

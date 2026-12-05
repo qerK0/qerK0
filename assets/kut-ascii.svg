@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 432" width="1200" height="432" shape-rendering="crispEdges">
+<defs></defs>
+<polygon points="9,1.5 1191,1.5 1191,9 1198.5,9 1198.5,423 1191,423 1191,430.5 9,430.5 9,423 1.5,423 1.5,9 9,9" fill="#060B18" stroke="#6BE4A0" stroke-width="3"/>
+<rect x="3" y="3" width="1194" height="43" fill="#10294A"/>
+<rect x="3" y="46" width="1194" height="2" fill="#6BE4A0" opacity=".6"/>
+<path d="M24 14h3v3h-3zM36 14h3v3h-3zM24 17h3v3h-3zM33 17h3v3h-3zM24 20h3v3h-3zM30 20h3v3h-3zM24 23h6v3h-6zM24 26h3v3h-3zM30 26h3v3h-3zM24 29h3v3h-3zM33 29h3v3h-3zM24 32h3v3h-3zM36 32h3v3h-3zM42 14h3v3h-3zM54 14h3v3h-3zM42 17h3v3h-3zM54 17h3v3h-3zM42 20h3v3h-3zM54 20h3v3h-3zM42 23h3v3h-3zM54 23h3v3h-3zM42 26h3v3h-3zM54 26h3v3h-3zM42 29h3v3h-3zM54 29h3v3h-3zM45 32h9v3h-9zM60 14h15v3h-15zM66 17h3v3h-3zM66 20h3v3h-3zM66 23h3v3h-3zM66 26h3v3h-3zM66 29h3v3h-3zM66 32h3v3h-3zM81 29h6v3h-6zM81 32h6v3h-6zM96 14h15v3h-15zM96 17h3v3h-3zM96 20h3v3h-3zM96 23h12v3h-12zM96 26h3v3h-3zM96 29h3v3h-3zM96 32h15v3h-15zM114 14h3v3h-3zM126 14h3v3h-3zM114 17h3v3h-3zM126 17h3v3h-3zM117 20h3v3h-3zM123 20h3v3h-3zM120 23h3v3h-3zM117 26h3v3h-3zM123 26h3v3h-3zM114 29h3v3h-3zM126 29h3v3h-3zM114 32h3v3h-3zM126 32h3v3h-3zM132 14h15v3h-15zM132 17h3v3h-3zM132 20h3v3h-3zM132 23h12v3h-12zM132 26h3v3h-3zM132 29h3v3h-3zM132 32h15v3h-15z" fill="#CFF3FF" />
+<rect x="1160" y="15" width="16" height="16" fill="#6BE4A0"/>
+<rect x="1134" y="15" width="16" height="16" fill="#FFD36B"/>
+<rect x="1108" y="15" width="16" height="16" fill="#FF5A5A"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="22" text-anchor="middle" shape-rendering="auto">
+<g fill="#7FA8C9" font-weight="400">
+<text x="117 131 383 397" y="80">)\/(</text>
+<text x="103 145 159 173 187 201 215 229 243 257 271 285 299 313 327 341 355 369 411" y="106">/\_______________/\</text>
+<text x="89 159 173 187 327 341 355 425" y="132">|.-..-.|</text>
+<text x="89 145 201 313 369 425" y="158">|()()|</text>
+<text x="103 159 173 187 257 327 341 355 411" y="184">\'-'^'-'/</text>
+<text x="117 229 243 257 271 285 397" y="210">\\___//</text>
+<text x="131 145 159 173 187 201 215 229 243 257 271 285 299 313 327 341 355 369 383 551 565 579 593 607 621 649 663 677 705 719 733 747 761 775 789 803 817 845 859 873 887 901 915 929" y="236">\_________________/talih,ruhdefterineyazılır</text>
+<text x="551 565 579 593 607 621 663 957" y="314">DEFTER[]</text>
+</g>
+<g fill="#FF5A5A" font-weight="700"><animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+<text x="173 341" y="158">@@</text>
+</g>
+<g fill="#FFD36B" font-weight="700">
+<text x="551 565 607 621 663 677 719 733 775 789 803 817 831 845" y="80">##############</text>
+<text x="551 565 593 607 663 677 719 733 803 817" y="106">##########</text>
+<text x="551 565 579 593 663 677 719 733 803 817" y="132">##########</text>
+<text x="551 565 593 607 663 677 719 733 803 817" y="158">##########</text>
+<text x="551 565 607 621 677 691 705 719 803 817" y="184">##########</text>
+<text x="453" y="340">*</text>
+</g>
+<g fill="#CFF3FF" font-weight="400">
+<text x="75 89 103 117 131 145 159 187 201 215 229 243 257 271 299 313 327 341 355 369 383 411 425 439 453 467 481 495" y="288">.-----..-----..-----..-----.</text>
+<text x="75 89 159 187 201 271 299 313 383 411 425 495" y="314">|7||7||7||J|</text>
+<text x="75 159 187 271 299 383 411 495" y="340">||||||||</text>
+<text x="75 145 159 187 257 271 299 369 383 411 481 495" y="366">|7||7||7||J|</text>
+<text x="75 89 103 117 131 145 159 187 201 215 229 243 257 271 299 313 327 341 355 369 383 411 425 439 453 467 481 495" y="392">'-----''-----''-----''-----'</text>
+</g>
+<g fill="#FF5A5A" font-weight="700">
+<text x="117 341" y="340">♥♦</text>
+</g>
+<g fill="#FFFFFF" font-weight="700">
+<text x="999 1013 1027 1041 1055 1069 1083" y="314">087/101</text>
+<text x="229" y="340">♠</text>
+</g>
+<g fill="#FFD36B" font-weight="400">
+<text x="677 691 705 719 733 747 761 775 789 803 817 831 845 859 873" y="314">###############</text>
+</g>
+<g fill="#FF5A5A" font-weight="700"><animate attributeName="opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/>
+<text x="887 901" y="314">##</text>
+</g>
+<g fill="#2A4A78" font-weight="400">
+<text x="915 929 943" y="314">---</text>
+</g>
+<g fill="#6BE4A0" font-weight="400">
+<text x="551 579 593 607 621 635 663 677 691 705 733 747 761 775 803 817 845 859 873 887 915 929 943 957 985 999 1027 1055 1069 1083 1097" y="366">&gt;everycardleftinyourhandisadebt</text>
+</g>
+<g fill="#6BE4A0" font-weight="700"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.55;.56;1" dur="1.1s" repeatCount="indefinite"/>
+<text x="1111" y="366">_</text>
+</g>
+</g>
+</svg>

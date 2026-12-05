@@ -22,14 +22,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stats card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=0A1633&title_color=6BE4A0&text_color=CFF3FF&icon_color=FFD36B&ring_color=6BE4A0&border_color=1C3B66&border_radius=0"
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
