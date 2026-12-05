@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://qerk0.github.io/BoraMertKalkanCV.github.io/"><img src="assets/btn-portfolio.svg" width="152" alt="Portfolio" /></a>
-  <a href="https://plursus.itch.io"><img src="assets/btn-itch.svg" width="152" alt="itch.io" /></a>
-  <a href="https://www.youtube.com/@Plursus0"><img src="assets/btn-youtube.svg" width="152" alt="YouTube" /></a>
-  <a href="https://www.linkedin.com/in/bora-mert-kalkan/"><img src="assets/btn-linkedin.svg" width="152" alt="LinkedIn" /></a>
-  <a href="mailto:kalkanboramert@gmail.com"><img src="assets/btn-email.svg" width="152" alt="Email" /></a>
+  <a href="https://qerk0.github.io/BoraMertKalkanCV.github.io/"><img src="assets/btn-portfolio.svg" width="138" alt="Portfolio" /></a>
+  <a href="https://plursus.itch.io"><img src="assets/btn-itch.svg" width="138" alt="itch.io" /></a>
+  <a href="https://www.youtube.com/@Plursus0"><img src="assets/btn-youtube.svg" width="138" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/bora-mert-kalkan/"><img src="assets/btn-linkedin.svg" width="138" alt="LinkedIn" /></a>
+  <a href="mailto:kalkanboramert@gmail.com"><img src="assets/btn-email.svg" width="138" alt="Email" /></a>
 </p>
 
 <p align="center">
